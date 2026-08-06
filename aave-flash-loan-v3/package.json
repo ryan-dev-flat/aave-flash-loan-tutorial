@@ -14,12 +14,12 @@
     "ethers": "^5.7.1",
     "hardhat": "^2.11.2",
     "hardhat-gas-reporter": "^1.0.9",
-    "solidity-coverage": "^0.8.2",
+    "solidity-coverage": "^0.8.17",
     "typechain": "^8.1.0"
   },
   "dependencies": {
     "@aave/core-v3": "^1.16.2",
-    "@openzeppelin/contracts": "^4.7.3",
+    "@openzeppelin/contracts": "^4.9.6",
     "dotenv": "^16.0.3"
   }
 }
